@@ -1,0 +1,13 @@
+[layout]
+extent_presets = [0.333, 0.5, 0.667]
+gap = 4
+
+[layout.scrolling]
+default_extent_fraction = 0.95
+center_focused = "never"
+center_underfull_strip = true
+
+[hot_corners.top_left]
+enabled = false
+delay_ms = 500
+action = "overview-open"

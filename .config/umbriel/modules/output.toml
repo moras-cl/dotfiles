@@ -1,0 +1,18 @@
+# https://docs.noctalia.dev/umbriel/outputs/
+
+[output.DP-3]
+mode = "2560x1080@99.943"
+position = [0, 0]
+scale = 1.0
+focus_at_startup = true
+
+[output.HDMI-A-1]
+mode = "1920x1080@100"
+position = [2560, 0]
+scale = 1.0
+
+[output.DP-3.layout]
+mode = "scrolling"
+
+[output.HDMI-A-1.layout]
+mode = "scrolling"

@@ -1,0 +1,29 @@
+[input.cursor]
+theme = ""
+size = 24
+hardware_cursor = true
+follows_focus = false
+warp_on_open = false
+hide_when_typing = false
+hide_timeout_ms = 10000
+hide_on_touch = true
+
+[input.mouse]
+accel_profile = "flat"
+sensitivity = 0.0
+natural_scroll = false
+
+[input.focus]
+follows_mouse = "sloppy"
+follows_mouse_max_scroll = 0.5
+
+[input.keyboard]
+layout = "us"
+variant = "altgr-intl"
+numlock_toggle = true
+
+[input.tablet]
+enabled = true
+map_to_output = "DP-3"
+map_to_focused_output = false
+map_to_focused_window = false

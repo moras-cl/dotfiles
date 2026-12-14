@@ -1,0 +1,17 @@
+[appearance]
+prefer_no_csd = true
+border_width = 2
+outer_border_width = 0
+corner_radius = 0
+
+[appearance.title_bar]
+mode = "off"
+
+[appearance.shadow]
+enabled = false
+
+[overview]
+zoom = 0.5
+scroll_factor_horizontal = 1.0
+scroll_factor_vertical = 1.0
+background_blur = true
